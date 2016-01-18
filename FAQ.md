@@ -22,6 +22,10 @@ While we don't have anything against a tabbed user interface, we really wanted t
 
 Having said that, [Issue #12](https://github.com/gnunn1/terminix/issues/12) is open with respect to incorporating tabs into the interface and will remain open to allow users to comment on it.
 
+##### When I split a terminal it starts in the home directory instead of inheriting the directory
+
+In Terminix the intention is that a split terminal should open in the same directory as the terminal that was split. The issue is caused by an issue in VTE configuration. This [page](https://github.com/gnunn1/terminix/wiki/VTE-Configuration-Issue) has more information on the issue and how to correct it.
+
 ### Notifications
 
 ##### What are notifications?
@@ -31,4 +35,8 @@ Terminix has a feature whereby it can send a notification to the desktop when a 
 ##### Why aren't notifications working for me?
 
 Currently notifications in Terminix required a version of the VTE widget that was patched by Fedora. This patch has not yet been accepted by upstream but is available in some other distributions such as Arch. In Arch it is available via the ```vte-notification-common``` and ```vte3-notification``` packages.
+
+##### I have the notification packages but it's still not working
+
+One reason this feature doesn't work on Arch is because of the VTE configuration issue. Please see this [page](https://github.com/gnunn1/terminix/wiki/VTE-Configuration-Issue) for more information on it and how to correct it.
 
