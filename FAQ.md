@@ -4,7 +4,7 @@ Here are the common frequently asked questions about Terminix.
 
 ##### Why are the terminal title bars so large?
 
-Terminix complies with the Gnome HIG and the UI of terminix is inspired by Gnome Builder. At some point we hope to add an option for a compact user interface that would reduce the titlebars and some of the other ui elements but at this point it is a low priority feature.
+Terminix complies with the Gnome HIG and the UI of terminix is inspired by [Gnome Builder](https://wiki.gnome.org/Apps/Builder). At some point we hope to add an option for a compact user interface that would reduce the titlebars and some of the other ui elements but at this point it is a low priority feature.
 
 ##### Why aren't sessions displayed as tabs?
 
