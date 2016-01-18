@@ -22,4 +22,6 @@ Fortunately fixing this issue is quite easy, you have two options as follows:
 . /etc/profile.d/vte.sh
 ```
 
-* Enable the option in your Terminix Profile (under Preferences) to use a login shell. 
+* Enable the option in your Terminix Profile (under Preferences) to use a login shell, the screenshot below shows the option that needs to be checked.
+
+![Profile - Command](http://gexperts.com/img/terminix/terminix_login_shell.png)
