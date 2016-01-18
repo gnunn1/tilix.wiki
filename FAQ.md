@@ -1,4 +1,4 @@
-Here are the common frequently asked questions about Terminix.
+Here are the frequently asked questions users typically ask about Terminix.
 
 ### General
 
