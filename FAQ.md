@@ -10,7 +10,7 @@ Terminix complies with the Gnome HIG and the UI of terminix is inspired by Gnome
 
 While we don't have anything against a tabbed user interface, we really wanted to try something different with Terminix. Most text editors use tabbed interfaces for navigating between open files, Gnome Builder is trying something different in this regard and we were curious to see how well this would work for a terminal emulator.
 
-Having said that, Issue #12 is open with respect to incorporating tabs into the interface and will remain open to allow users to comment on it.
+Having said that, [Issue #12](https://github.com/gnunn1/terminix/issues/12) is open with respect to incorporating tabs into the interface and will remain open to allow users to comment on it.
 
 ### Notifications
 
