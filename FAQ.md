@@ -26,6 +26,10 @@ Having said that, [Issue #12](https://github.com/gnunn1/terminix/issues/12) is o
 
 In Terminix the intention is that a split terminal should open in the same directory as the terminal that was split. The issue is caused by an issue in VTE configuration. This [page](https://github.com/gnunn1/terminix/wiki/VTE-Configuration-Issue) has more information on the issue and how to correct it.
 
+##### Is it possible to use the new overlay scrollbars introduced in Adwaita?
+
+No, unfortunately using those require the use of a GTKScrolledWindow which is not supported by the VTE widget as per [upstream](https://bugzilla.gnome.org/show_bug.cgi?id=760718).
+
 ### Notifications
 
 ##### What are notifications?
