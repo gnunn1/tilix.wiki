@@ -11,3 +11,13 @@ terminix -a terminal-split-horizontal -x "yaourt -Syua"
 The -a, or --action, command line switch is what is used to specify the action to be executed. Any action executed is always done relative to the terminal where the command was executed. Any command line parameters that are specified as part of the command get passed to the new terminal. This allows you to do a variety of things such as use a different profile, specify the working directory or as per the example above, execute a command.
 
 #### Supported Actions
+
+The actions are specified using the same keys you see in dconf for the key shortcuts at ```/com/gexperts/Terminix/keybindings```. While any action shown here can be sent via the action parameter, not all of them are supported or will work. Some of the actions, such as Synchronize Input, would require additional parameters to function correctly.
+
+The table below is the list of officially supported actions at this time:
+
+Action | Description
+-------|------------
+terminal-split-horizontal | Splits the terminal horizontally
+terminal-split-vertical | Splits the terminal vertically
+app-new-window | Creates a new Terminix window
