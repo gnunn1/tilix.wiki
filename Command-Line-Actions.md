@@ -21,3 +21,4 @@ Action | Description
 terminal-split-horizontal | Splits the terminal horizontally
 terminal-split-vertical | Splits the terminal vertically
 app-new-window | Creates a new Terminix window
+app-new-session | Creates a new Terminix session
