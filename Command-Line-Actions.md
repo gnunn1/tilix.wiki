@@ -2,10 +2,10 @@
 
 *Note this feature is as of Terminix 0.40
 
-Terminix supports the use of command line actions to have the running instance execute an action that you would typically do through the user interface. The use case for this functionality is to be able run a script within terminix that causes it to perform certain commands. For example, to have Terminix run the command ```yaourt -Syua``` in a new terminal that is split horizontally, the following command can be used:
+Terminix supports the use of command line actions to have the running instance execute an action that you would typically do through the user interface. The use case for this functionality is to be able run a script within terminix that causes it to perform certain commands. For example, to have Terminix run the command ```yaourt -Syua``` in a new terminal that is split right, the following command can be used:
 
 ```
-terminix -a terminal-split-horizontal -x "yaourt -Syua"
+terminix -a terminal-split-right -x "yaourt -Syua"
 ```
 
 The -a, or --action, command line switch is what is used to specify the action to be executed. Any action executed is always done relative to the terminal where the command was executed. Any command line parameters that are specified as part of the command get passed to the new terminal. This allows you to do a variety of things such as use a different profile, specify the working directory or as per the example above, execute a command.
@@ -18,7 +18,7 @@ The table below is the list of officially supported actions at this time:
 
 Action | Description
 -------|------------
-terminal-split-horizontal | Splits the terminal horizontally
-terminal-split-vertical | Splits the terminal vertically
+terminal-split-right | Splits the terminal right
+terminal-split-down | Splits the terminal down
 app-new-window | Creates a new Terminix window
 app-new-session | Creates a new Terminix session
