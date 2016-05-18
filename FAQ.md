@@ -36,7 +36,18 @@ Making scrollbars transparent requires CSS specific to that theme. At this time 
 
 ##### Where is the option to get the cool colored prompts like in the screenshots?
 
-That comes from [powerline](https://github.com/powerline/powerline) and is not something Terminix provides. 
+That comes from [powerline](https://github.com/powerline/powerline) and is not something Terminix provides.
+
+##### What variables are supported in custom titles?
+
+The following variables are supported:
+
+${title}
+${iconTitle} 
+${id}
+${directory}
+${columns}
+${rows}
 
 ### Notifications
 
