@@ -42,7 +42,7 @@ That comes from [powerline](https://github.com/powerline/powerline) and is not s
 
 The following variables are supported:
 
-Action | Description
+Variable | Description
 -------|------------
 ${title} | The title of the terminal
 ${iconTitle} | The icon title of the terminal
