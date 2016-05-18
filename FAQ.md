@@ -42,12 +42,14 @@ That comes from [powerline](https://github.com/powerline/powerline) and is not s
 
 The following variables are supported:
 
-${title}
-${iconTitle} 
-${id}
-${directory}
-${columns}
-${rows}
+Action | Description
+-------|------------
+${title} | The title of the terminal
+${iconTitle} | The icon title of the terminal
+${id} | The numeric terminal ID (i.e. 1,2,3,4)
+${directory} | The current working directory in the terminal
+${columns} | The number of columns in the terminal
+${rows} | the number of rows in the terminal
 
 ### Notifications
 
