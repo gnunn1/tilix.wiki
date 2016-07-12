@@ -60,7 +60,4 @@ As changes in the Terminix tree occur, it may be necessary to adjust the autotoo
 - icons under `data/resources/icons/`
 - icons under `data/icons`
 
-These additional files require some actions:
-
-- .po language files under po/: the respective language code must be added to `po/LINGUAS` or the respective translations will not be installed
-- other files must be analyzed on a case-by-case basis
+Other files must be analyzed on a case-by-case basis.
