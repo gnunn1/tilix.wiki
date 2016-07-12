@@ -5,7 +5,7 @@
 - `autoconf >= 2.69`, `automake >= 1.15` and `gettext >= 0.19.7` (may work with older versions, but not tested)
 - `dmd` compiler executable is in the `$PATH`
 - `pkg-config`
-- `gtkd-3` and `vted-3` or `gtkd-3-dmd` and `vted-3-dmd` (buth shared libraries and "headers") compiled with `dmd` (instructions to build these below)
+- `gtkd-3` and `vted-3` or `gtkd-3-dmd` and `vted-3-dmd` (both shared libraries and "headers") compiled with `dmd` (instructions to build these below)
 
 ### Building Terminix
 
