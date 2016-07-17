@@ -4,7 +4,9 @@ Here are the frequently asked questions users typically ask about Terminix.
 
 ##### Is there a 32 bit version available?
 
-At this time there is no 32 bit version of Terminix available. Building and testing on 32 bit is a significant effort that we'd rather devote to development. The number of people using 32 bit Linux on the desktop is rather small and shrinking all the time so we feel it's the right choice at this time. Having said that, if someone wants to build and test Terminix on a 32 bit platform we'd be happy to accept any PRs to fix 32 bit issues.
+At this time there is no 32 bit version of Terminix available. Building and testing on 32 bit is a significant effort that we'd rather devote to development. The number of people using 32 bit Linux on the desktop is rather small and shrinking all the time so we feel it's the right choice at this time. Having said that, if people want to build and test Terminix on a 32 bit platform we'd be happy to accept any PRs to fix 32 bit issues.
+
+At this point as of 17 July 2016, one PR that hopefully allows Terminix to compile and run as a 32 bit application has been accepted, however as per above no official project testing/support is being done to support this.
 
 ##### Why use D instead of &lt;insert language&gt; here
 
@@ -50,6 +52,10 @@ ${id} | The numeric terminal ID (i.e. 1,2,3,4)
 ${directory} | The current working directory in the terminal
 ${columns} | The number of columns in the terminal
 ${rows} | the number of rows in the terminal
+
+##### I set a background image in preferences but it is not visible, how do I fix this?
+
+Background images requires transparency to work, in order to view the background image you need to adjust the transparency slider in the appropriate profile.
 
 ### Notifications
 
