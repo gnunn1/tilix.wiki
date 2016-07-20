@@ -3,7 +3,7 @@
 ### Requirements
 
 - `autoconf >= 2.69`, `automake >= 1.15` and `gettext >= 0.19.7` (may work with older versions, but not tested)
-- D compiler executable is in the `$PATH` (currently, only `dmd` is supported out of the box. `ldc` from git master also works and there is a workaround to build with latest stable release LDC 1.0.0. See https://github.com/gnunn1/terminix/issues/387 for more information)
+- D compiler executable is in the `$PATH` (currently, only `dmd` is supported out of the box. `ldc` from git master also works and there is a workaround to build with latest stable release LDC 1.0.0. See [#387](https://github.com/gnunn1/terminix/issues/387) for more information)
 - `pkg-config`
 - `gtkd-3` and `vted-3` (both shared libraries and "headers") built with the same compiler that will be used to build Terminix (instructions to build these below)
 
