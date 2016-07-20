@@ -3,9 +3,9 @@
 ### Requirements
 
 - `autoconf >= 2.69`, `automake >= 1.15` and `gettext >= 0.19.7` (may work with older versions, but not tested)
-- `dmd` compiler executable is in the `$PATH`
+- D compiler executable is in the `$PATH` (currently, only `dmd` is supported out of the box. `ldc` from git master also works and there is a workaround to build with latest stable release LDC 1.0.0. See #387 for more information)
 - `pkg-config`
-- `gtkd-3` and `vted-3` or `gtkd-3-dmd` and `vted-3-dmd` (both shared libraries and "headers") compiled with `dmd` (instructions to build these below)
+- `gtkd-3` and `vted-3` (both shared libraries and "headers") built with the same compiler that will be used to build Terminix (instructions to build these below)
 
 ### Building Terminix
 
@@ -21,12 +21,13 @@ $ sudo make install
 Some parameters may be added to these commands:
 
 - `./configure` accepts a `--prefix=/path/to/prefix` parameter (defaults to `/usr/local`)
-- compiler flags may be passed to `dmd` in variable `DCFLAGS`. Default value is `-O`. A release version of Terminix can be built with command `make DCFLAGS='-O -inline -release -version=StdLoggerDisableTrace'`
+- the compiler detection may be overridden by passing `DC=compiler` to the `make` command (The DMD-compatible wrapper must be used, i.e. `DC=ldmd` to use the `ldc` compiler).
+- compiler flags may be passed in variable `DCFLAGS`. Default value is `-O`. A release version of Terminix can be built with command `make DCFLAGS='-O -inline -release -version=StdLoggerDisableTrace'`
 - it is possible to specify the installation root to `make install` in variable `DESTDIR` (defaults to `/`).
 
 ### Building GtkD Shared libraries
 
-GtkD tarball comes with a handmade makefile, so building and installing it can be done with the following commands:
+GtkD tarball comes with a handmade Makefile, so building and installing it can be done with the following commands:
 
 ```
 $ make DC='dmd' DCFLAGS='-O -release -inline' shared-libs shared-gstreamer shared-vte
@@ -36,6 +37,8 @@ $ make prefix=/path/to/prefix DESTDIR=/path/to/install \
 ```
 
 These commands install all the shared libraries, although Terminix only requires the `gtkd` and `vted` ones (headers for these are also required). Please, refer to the [GtkD](https://github.com/gtkd-developers/GtkD) README for the dependencies and further details.
+
+The command above builds GtkD with dmd, but it also can be built with `DC='ldc'` (this is the default if no `DC` is informed)
 
 If the system already contains GtkD libraries compiled with another D compiler, it is necessary to add a suffix to the installed files to avoid conflicts. It may be done by changing the makefile with the following command run from GtkD top directory: 
 
@@ -59,5 +62,6 @@ As changes in the Terminix tree occur, it may be necessary to adjust the autotoo
 - `.ui` GtkBuilder files under `data/resources/ui/`
 - icons under `data/resources/icons/`
 - icons under `data/icons`
+- translation files under `po/`
 
 Other files must be analyzed on a case-by-case basis.
