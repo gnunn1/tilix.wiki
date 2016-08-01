@@ -57,6 +57,10 @@ ${rows} | the number of rows in the terminal
 
 Background images requires transparency to work, in order to view the background image you need to adjust the transparency slider in the appropriate profile.
 
+##### I'm using Unity and can't figure out to access the Preferences dialog?
+
+If you have the option Application Menu in windows titlebar enabled in Unity there is no way to access the preferences dialog except via a shortcut. This appears to be a an issue with Unity, see issue #241 for more information.
+
 ### Notifications
 
 ##### What are notifications?
