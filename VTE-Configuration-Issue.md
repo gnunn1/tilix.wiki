@@ -19,7 +19,7 @@ Fortunately fixing this issue is quite easy, you have two options as follows:
 
 * Update ```~.bashrc``` (or ```~.zshrc``` if you are using zsh) to execute vte.sh directly, this involves adding the following line at the end of the file.
 ```
-. /etc/profile.d/vte.sh
+source /etc/profile.d/vte.sh
 ```
 
 * Enable the option in your Terminix Profile (under Preferences) to use a login shell, the screenshot below shows the option that needs to be checked.
