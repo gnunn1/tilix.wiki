@@ -15,12 +15,18 @@ This means that on some Linux distributions vte.sh never gets executed and VTE l
 
 #### Fixing the issue
 
-Fortunately fixing this issue is quite easy, you have two options as follows:
+Fortunately fixing this issue is quite easy as follows:
 
 * Update ```~.bashrc``` (or ```~.zshrc``` if you are using zsh) to execute vte.sh directly, this involves adding the following line at the end of the file.
 ```
 source /etc/profile.d/vte.sh
 ```
+
+On Ubuntu (16.04), a symlink is probably missing. You can create it with: 
+```
+ln -s /etc/profile.d/vte-2.91.sh /etc/profile.d/vte.sh
+```
+
 
 * Enable the option in your Terminix Profile (under Preferences) to use a login shell, the screenshot below shows the option that needs to be checked.
 
