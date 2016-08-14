@@ -31,7 +31,7 @@ Regular Express| Action | Parameter | Description
 
 ### How It Works
 
-To get the most of out of this feature, it's important to understand how this works under the hood. As an overview, Terminix uses a GTK component called the VTE to perform the actual terminal emulation. When changes occur in the VTE, it triggers an event to notify Terminix but does not include any information about the change itself. In order to execute triggers, Terminix saves the current row and column reported by the change so that when the next change event happens only the delta is processed for triggers.
+To get the most of out of this feature, it's important to understand how this works under the hood. As an overview, Terminix uses a GTK component called the VTE to perform the actual terminal emulation. When changes occur in the VTE, it triggers an event to notify Terminix but does not include any information about the change itself. In order to execute triggers, Terminix saves the current row and column reported by the VTE so that when the next change event happens only the delta is processed for triggers.
 
 This means that any change in the terminal will be processed but the grouping of these changes is entirely up to the VTE. For example, when typing text Terminix will run triggers against each character entered by the user individually, it does not run triggers against the full command. 
 
