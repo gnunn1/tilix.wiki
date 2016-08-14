@@ -15,6 +15,12 @@ Execute Command | This action executes the command provided in the parameter fie
 Send Notification | Sends a notification to the desktop environment. Two variables are supported by this action, *title* and *body*.
 Update Title | Updates the terminal title using the parameter field, it sets the override title specified in Layout Options.
 
+### Options
+
+Terminix has an option to limit the number of lines that are checked for triggers, this is intended to improve performance on slower hardware. Every time a change happens in the terminal, this is reported to Terminix as a block of text. This block might consist of just a single character when the user is typing, or it might consist of several thousand lines when outputting a large text file via cat.
+
+In the later scenario, we may generally not be too interested in checking for triggers in all lines of text. When this option is active, Terminix will only check the lines changed from the end of the text. So for example, if a block of text consisting of 20,000 lines of text was received but the option limit was active at 256, only the last 256 lines would be checked.
+
 ### Examples
 
 Here are some examples to help you use this feature:
@@ -25,5 +31,7 @@ Regular Express| Action | Parameter | Description
 
 ### How It Works
 
+To get the most of out of this feature, it's important to understand how this works under the hood.
 
+Terminix
 
