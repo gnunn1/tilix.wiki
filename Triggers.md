@@ -14,6 +14,8 @@ Update State | This action updates the state that Terminix maintains about the t
 Execute Command | This action executes the command provided in the parameter field.
 Send Notification | Sends a notification to the desktop environment. Two variables are supported by this action, *title* and *body*.
 Update Title | Updates the terminal title using the parameter field, it sets the override title specified in Layout Options.
+Play Bell | Plays the bell noise, this action takes no parameters
+Send Text | Sends the text in the parameter field to the terminal
 
 ### Options
 
