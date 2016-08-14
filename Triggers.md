@@ -31,7 +31,11 @@ Regular Express| Action | Parameter | Description
 
 ### How It Works
 
-To get the most of out of this feature, it's important to understand how this works under the hood.
+To get the most of out of this feature, it's important to understand how this works under the hood. As an overview, Terminix uses a GTK component called the VTE to perform the actual terminal emulation. When changes occur in the VTE, it triggers an event to notify Terminix but does not include any information about the change itself. In order to execute triggers, Terminix saves the current row and column reported by the change so that when the next change event happens only the delta is processed for triggers.
 
-Terminix
+This means that any change in the terminal will be processed but the grouping of these changes is entirely up to the VTE. For example, when typing text Terminix will run triggers against each character entered by the user individually, it does not run triggers against the full command. 
+
+When outputting large amounts of text, i.e. cat'ing a large file, the VTE tends to report changes in very large chunks. This makes perfect sense the VTE needs to maintain a certain level of performance and caps the framerate by omitting rendering of text when it is not needed. As a result, when the scrollback buffer is limited (default in Terminix is 8192), not all of the text may be available to Terminix since it has already scrolled out of range of the buffer.
+
+Thus if you want Terminix to process triggers for every line of text, you must set the scrollback buffer to unlimited and the trigger lines option to unlimited.
 
