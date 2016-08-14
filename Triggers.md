@@ -14,3 +14,16 @@ Update State | This action updates the state that Terminix maintains about the t
 Execute Command | This action executes the command provided in the parameter field.
 Send Notification | Sends a notification to the desktop environment. Two variables are supported by this action, *title* and *body*.
 Update Title | Updates the terminal title using the parameter field, it sets the override title specified in Layout Options.
+
+### Examples
+
+Here are some examples to help you use this feature:
+
+Regular Express| Action | Parameter | Description
+-------|-----|-----|-----
+^\[(?P<user>.*)@(?P<host>[-a-zA-Z0-9]*)|Update State|username=$1;hostname=$2|Parses the username and hostname from a Linux prompt command that uses the following format: *[username@hostname directory]$*
+
+### How It Works
+
+
+
