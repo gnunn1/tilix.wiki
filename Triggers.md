@@ -1,3 +1,5 @@
+*Note that trigger support requires that the GTK VTE widget be built with a terminix specific (patch)[https://github.com/gnunn1/terminix/blob/master/experimental/vte/alternate-screen.patch], otherwise triggers are disabled and are not available. Trigger support is considered experimental at this time.*
+
 ### Introduction
 
 Terminix supports the concept of triggers, these are regular expressions defined by the user that when matched against text output by the terminal trigger an action. A trigger consists of a regular expression, the action to execute and a parameter string. Depending on the action, the parameter may not be used at all, may be a single string or a semi-colon delimited list of variables.
