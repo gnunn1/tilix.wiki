@@ -1,4 +1,4 @@
-*Note that trigger support requires that the GTK VTE widget be built with a terminix specific (patch)[https://github.com/gnunn1/terminix/blob/master/experimental/vte/alternate-screen.patch], otherwise triggers are disabled and are not available. Trigger support is considered experimental at this time.*
+*Note that trigger support requires that the GTK VTE widget be built with a terminix specific [patch](https://github.com/gnunn1/terminix/blob/master/experimental/vte/alternate-screen.patch), otherwise triggers are disabled and are not available. Trigger support is considered experimental at this time.*
 
 ### Introduction
 
