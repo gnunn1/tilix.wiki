@@ -12,6 +12,8 @@ Note that when an automatic profile change is active, the menu to switch to diff
 
 Configuring profile switching in Terminix is done in the Advanced tab of the profile settings. Here you can configure the list of usernames, hostnames and directories that will trigger the profile change. The format used for the string is ```username@hostname:directory``` where either username, hostname or directory can be omitted but not all. Also at least one delimiter, either *@* or *:*, is also required to indicate which string is being represented.
 
+Note that changing based on username requires the use of a trigger to extract the username from the terminal output text.
+
 ### Remote Configuration
 
 To enable profile changes when using SSH to connect to remote systems, the remote system must be configured to include an additional script or an appropriate trigger configured. 
