@@ -18,6 +18,7 @@ Send Notification | Sends a notification to the desktop environment. Two variabl
 Update Title | Updates the terminal title using the parameter field, it sets the override title specified in Layout Options.
 Play Bell | Plays the bell noise, this action takes no parameters
 Send Text | Sends the text in the parameter field to the terminal
+Insert Password | Shows the password manager to enable a password to be inserted into the terminal
 
 ### Options
 
