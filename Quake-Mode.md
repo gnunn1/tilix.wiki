@@ -12,6 +12,8 @@ When Terminix is run with the --quake switch, it will check if a quake style win
 
 Configuring this hot key for Gnome is quite simple, simply open the Keyboard settings and configure a hot key as per the example in the screenshot below:
 
+![](http://gexperts.com/img/terminix/hotkey.png)
+
 ### Wayland
 
 There is a limitation with Wayland, the settings to use a monitor other then the primary monitor is disabled. This is because Wayland does not support moving a Window programatically between monitors.
