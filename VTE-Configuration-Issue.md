@@ -19,7 +19,9 @@ Fortunately fixing this issue is quite easy as follows:
 
 * Update ```~.bashrc``` (or ```~.zshrc``` if you are using zsh) to execute vte.sh directly, this involves adding the following line at the end of the file.
 ```
-source /etc/profile.d/vte.sh
+if [[ $TERMINIX_ID ]]; then
+        source /etc/profile.d/vte.sh
+fi
 ```
 
 On Ubuntu (16.04), a symlink is probably missing. You can create it with: 
