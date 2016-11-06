@@ -52,6 +52,8 @@ ${id} | The numeric terminal ID (i.e. 1,2,3,4)
 ${directory} | The current working directory in the terminal
 ${columns} | The number of columns in the terminal
 ${rows} | the number of rows in the terminal
+${hostname} | the hostname of the current session, availability dependent on the VTE script being configured on remote systems or triggers
+${username} | the current username, requires trigger support and an appropriate trigger be configured
 
 ##### I set a background image in preferences but it is not visible, how do I fix this?
 
