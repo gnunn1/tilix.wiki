@@ -16,4 +16,4 @@ Configuring this hot key for GNOME is quite simple, simply open the Keyboard set
 
 ### Wayland
 
-There is a limitation with Wayland, the settings to use a monitor other then the primary monitor is disabled. This is because Wayland does not support moving a window programmatically between monitors.
+There is a limitation with Wayland: the setting to use a monitor other than the primary monitor is disabled. This is because Wayland does not support moving a window programmatically between monitors.
