@@ -55,7 +55,7 @@ ${rows} | the number of rows in the terminal
 ${hostname} | the hostname of the current session, availability dependent on the VTE script being configured on remote systems or triggers
 ${username} | the current username, requires trigger support and an appropriate trigger be configured
 
-##### What variables are supported in custom application titles
+##### What variables are supported in custom application titles?
 
 The following variables are supported:
 
