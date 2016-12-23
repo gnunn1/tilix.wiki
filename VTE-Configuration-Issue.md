@@ -17,7 +17,7 @@ This means that on some Linux distributions vte.sh never gets executed and VTE l
 
 Fortunately fixing this issue is quite easy, you can do one of the two options below.
 
-###### Source vte.sh in bashrc
+###### 1. Source vte.sh in bashrc
 
 Update ```~.bashrc``` (or ```~.zshrc``` if you are using zsh) to execute vte.sh directly, this involves adding the following line at the end of the file.
 ```
@@ -45,7 +45,7 @@ function custom_prompt() {
 PROMPT_COMMAND=`custom_prompt`
 ```
 
-###### Use a login prompt
+###### 2. Use a login prompt
 
 Enable the option in your Terminix Profile (under Preferences) to use a login shell, the screenshot below shows the option that needs to be checked.
 
