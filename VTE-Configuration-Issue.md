@@ -21,7 +21,7 @@ Fortunately fixing this issue is quite easy, you can do either of the two option
 
 Update ```~.bashrc``` (or ```~.zshrc``` if you are using zsh) to execute vte.sh directly, this involves adding the following line at the end of the file.
 ```
-if [[ $TERMINIX_ID ]]; then
+if [[ $TILIX_ID ]]; then
         source /etc/profile.d/vte.sh
 fi
 ```
