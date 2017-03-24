@@ -1,1 +1,1 @@
-Welcome to the terminix wiki!
+Welcome to the Tilix wiki!
