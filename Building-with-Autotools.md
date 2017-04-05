@@ -22,7 +22,7 @@ Some parameters may be added to these commands:
 
 - `./configure` accepts a `--prefix=/path/to/prefix` parameter (defaults to `/usr/local`)
 - the compiler detection may be overridden by passing `DC=compiler` to the `make` command (The DMD-compatible wrapper must be used, i.e. `DC=ldmd` to use LDC).
-- compiler flags may be passed in variable `DCFLAGS`. Default value is `-O`. A release version of Tilix can be built with command `make DCFLAGS='-O -inline -release -version=StdLoggerDisableTrace'`
+- compiler flags may be passed in variable `DCFLAGS`. Default value is `-O`. A release version of Tilix can be built with `DCFLAGS='-O -inline -release -version=StdLoggerDisableTrace'`
 - it is possible to specify the installation root to `make install` in variable `DESTDIR` (defaults to `/`).
 
 ### Building GtkD Shared libraries
@@ -43,10 +43,10 @@ The command above builds GtkD with LDC, but it also can be built with `DC='dmd'`
 If the system already contains GtkD libraries compiled with another D compiler, it is necessary to add a suffix to the installed files to avoid conflicts. It may be done by changing the Makefile with the following command run from GtkD top directory, e.g.: 
 
 ```
-sed -i 's#-$(MAJOR)#-$(MAJOR)-dmd#g' GNUmakefile
+$ sed -i 's#-$(MAJOR)#-$(MAJOR)-dmd#g' GNUmakefile
 ```
 
-This way, libraries `gtkd-3-dmd` and `vted-3-dmd` will be generated.
+This way, libraries `gtkd-3-dmd` and `vted-3-dmd` will be generated (Tilix also checks for suffixed libs).
 
 ### Generating Source Tarball
 
