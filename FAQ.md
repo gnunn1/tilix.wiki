@@ -83,3 +83,13 @@ Currently notifications in Tilix required a version of the VTE widget that was p
 
 One reason this feature doesn't work on Arch is because of the VTE configuration issue. Please see this [page](https://github.com/gnunn1/tilix/wiki/VTE-Configuration-Issue) for more information on it and how to correct it.
 
+### Other issues
+
+##### Tilix on Ubuntu 17.10
+Currently building and running Tilix on Ubuntu 17.10 will lead to:
+```
+glib.GException.GException@../../.dub/packages/gtk-d-3.5.1/gtk-d/src/glib/GException.d(40): PCRE2 not supported
+```
+
+That happens because Ubuntu 17.10 hasn't updated [VTE to PCRE2](https://bugs.launchpad.net/ubuntu/+source/gnome-terminal/+bug/1666264).
+Please see issue [#916](https://github.com/gnunn1/tilix/issues/916) 
