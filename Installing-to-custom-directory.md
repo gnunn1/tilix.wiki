@@ -4,10 +4,13 @@ However, If you are interested in installing Tilix to a custom location, you can
 
 Follow the steps below to re-compile the glib schema on your machine : 
 1. Create a backup of your existing compiled schema.
+
    `sudo mv /usr/share/glib-2.0/schemas/gschemas.compiled /usr/share/glib-2.0/schemas/gschemas.compiled.bak`
 2. Link the Tilix gschema symbolically to `/usr/share/glib-2.0/schemas/`
+
    `sudo ln --symbolic /path/to/tilix/data/gsettings/com.gexperts.Tilix.gschema.xml /usr/share/glib-2.0/schemas/`
 3. Re-compile the schemas to apply the newly added schema.
+
    `sudo glib-compile-schemas /usr/share/glib-2.0/schemas/`
 
 This should re-compile the necessary schema along with the existing ones and should be sufficient to run your installed version of Tilix right out of your custom directory.
