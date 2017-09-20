@@ -26,7 +26,7 @@ If you opt for the script, first scp the script ```/usr/share/tilix/scripts/tili
 
 if you switch users on the remote system, you may need to source the script somewhere so it is available to all users.
 
-### Alternative configuration
+#### Alternative Remote Configuration
 
 If for some reason installing shell integration scripts on all remote SSH hosts is cumbersome, you can use shell aliases to fake the remote hostname, for example:
 
