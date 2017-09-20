@@ -25,3 +25,5 @@ If you opt for the script, first scp the script ```/usr/share/tilix/scripts/tili
 ```
 
 if you switch users on the remote system, you may need to source the script somewhere so it is available to all users.
+
+### Remote Configuration
