@@ -39,7 +39,7 @@ This can be achieved by calling `__vte_osc7` which gets defined when you source
 ```
 function custom_prompt() {
   __git_ps1 "\[\033[0;31m\]\u \[\033[0;36m\]\h:\w\[\033[00m\]" " \n\[\033[0;31m\]>\[\033[00m\] " " %s"
-  VTE_PWD_THING="$(__vte_osc7)"
+  VTE_PWD_THING="\[$(__vte_osc7)\]"
   PS1="$PS1$VTE_PWD_THING"
 }
 PROMPT_COMMAND=`custom_prompt`
