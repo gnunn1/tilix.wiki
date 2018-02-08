@@ -20,9 +20,7 @@ Tilix complies with the Gnome HIG and the UI of Tilix is inspired by [Gnome Buil
 
 ##### Why aren't sessions displayed as tabs?
 
-While we don't have anything against a tabbed user interface, we really wanted to try something different with Tilix. Most text editors use tabbed interfaces for navigating between open files, Gnome Builder is trying something different in this regard and we were curious to see how well this would work for a terminal emulator.
-
-This was discussed as part of [Issue #12](https://github.com/gnunn1/tilix/issues/12) which has been closed, there are no plans to support tabs in the future.
+Tilix supports session tabs since release 1.7.0. Under Preference -> Appearance, there is an option to use tabs instead of sidebar.
 
 ##### When I split a terminal it starts in the home directory instead of inheriting the directory
 
