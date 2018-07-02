@@ -16,4 +16,10 @@ Configuring this hot key for GNOME is quite simple, simply open the Keyboard set
 
 ### Wayland
 
+To use with Wayland you need to change the command above to:
+
+```
+env GDK_BACKEND=x11 tilix --quake
+```
+
 There is a limitation with Wayland: the setting to use a monitor other than the primary monitor is disabled. This is because Wayland does not support moving a window programmatically between monitors.
