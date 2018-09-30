@@ -1,3 +1,5 @@
+*Note that Autotools is deprecated in favor of Meson and will be replaced in the future, however Tilix will support both for the next release (1.8.7) to give people time to transition but removed in the 1.8.9 timeframe.*
+
 # Building with Autotools
 
 ### Requirements
