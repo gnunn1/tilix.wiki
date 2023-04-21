@@ -5,7 +5,7 @@ To build Tilix with meson, the following steps are required:
 1. First fetch the dependencies that Tilix requires using the D tool ```dub```. Note that this step is required due to a bug in Meson 0.48, it is expected that this step will be eliminated with the next release of Meson.
 
 ```
-dub fetch gtk-d --version=3.8.3
+dub fetch gtk-d@3.10.0
 dub build gtk-d:gtkd --compiler=ldc2
 dub build gtk-d:vte --compiler=ldc2
 ```
@@ -14,7 +14,7 @@ dub build gtk-d:vte --compiler=ldc2
 
 ```
 cd tilix
-meson <builddir> --prefix=/usr
+meson setup <builddir> --prefix=/usr
 cd <builddir>
 ninja
 ```
